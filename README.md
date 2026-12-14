@@ -1,5 +1,9 @@
 # pi-lumo
 
+> [!WARNING]
+> **Deprecated:** the `lumo-github` integration is deprecated and no longer works.
+> Use [Lumo Code](https://developers.proton.com/lumo-code) instead — it is the supported, better way to handle GitHub interactions.
+
 Use Proton Lumo as a model provider in the [Pi coding agent](https://github.com/badlogic/pi-mono).
 
 The extension adds three choices to Pi's model picker:
